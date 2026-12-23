@@ -167,7 +167,7 @@ const Work = () => {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gray-800/90 hover:bg-gray-700 text-white border border-gray-700 transition-colors"
                       >
                         <span>View Repository</span>
-                        <span>&nearr;</span>
+                        
                       </a>
                     ) : (
                       <span className="text-gray-500 text-xs">
@@ -183,7 +183,7 @@ const Work = () => {
                         className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-[#8245ec] to-[#a855f7] hover:opacity-90 text-white shadow-md shadow-purple-500/25 transition-opacity"
                       >
                         <span>View Live Project</span>
-                        <span>&nearr;</span>
+                        
                       </a>
                     ) : (
                       <span className="text-gray-500 text-xs">
