@@ -27,7 +27,7 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        "service_hi98wpf",
+        "service_g3o7tux",
         "template_5w16frm",
         form.current,
         "XZRU32dv53OPCCNt4"
