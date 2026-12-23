@@ -1,4 +1,3 @@
-
 // =====================================================
 // Skills Section Logos
 // =====================================================
@@ -282,10 +281,11 @@ export const education = [
 
     desc: "Completed Intermediate in Computer Science (ICS) under BISE Gujranwala, building strong analytical foundations in Mathematics, Physics, and Computer Programming.",
 
+    degree: "BISE Gujranwala — ICS (Intermediate in Computer Science)",
+  },
+
+  {
 Use code with caution.
-degree: "BISE Gujranwala — ICS (Intermediate in Computer Science)",
-},
-{
 id: 2,
 img: ghsLogo,
 school: "Govt High School No. 2, Qila Didar Singh, Gujranwala",
@@ -513,4 +513,3 @@ github: "https://github.com/145zameerhassanshah/tsms",
 webapp: "https://tsms.ae/",
 },
 ];
-
