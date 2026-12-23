@@ -30,7 +30,7 @@ const Contact = () => {
         "service_hi98wpf",
         "template_5w16frm",
         form.current,
-        "V1thHqh9BGHeOumtV"
+        "XZRU32dv53OPCCNt4"
       )
       .then(
         () => {
