@@ -236,7 +236,10 @@ const Contact = () => {
             </form>
           </div>
         </div>
+      </div>
+    </section>
   );
 };
 
 export default Contact;
+
