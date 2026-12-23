@@ -38,7 +38,6 @@ import githubLogo from "./assets/tech_logo/github.png";
 import vscodeLogo from "./assets/tech_logo/vscode.png";
 import postmanLogo from "./assets/tech_logo/postman.png";
 
-
 // =====================================================
 // Experience Section Logos
 // =====================================================
@@ -48,7 +47,6 @@ import gbaLogo from "./assets/company_logo/gba_logo.png";
 import asLogo from "./assets/company_logo/aimget_logo.jpg";
 import stLogo from "./assets/company_logo/sizdom_logo.jpg";
 
-
 // =====================================================
 // Education Section Logos
 // =====================================================
@@ -56,7 +54,6 @@ import stLogo from "./assets/company_logo/sizdom_logo.jpg";
 import puLogo from "./assets/education_logo/pu_logo.jpg";
 import gdcLogo from "./assets/education_logo/gdc_logo.jpg";
 import ghsLogo from "./assets/education_logo/ghs_logo.jpg";
-
 
 // =====================================================
 // Project Section Logos
@@ -75,7 +72,6 @@ import Safe_CapitalLogo from "./assets/work_logo/trading.jpg";
 import carTradezLogo from "./assets/work_logo/cartradez.jpeg";
 import ginvoiceLogo from "./assets/work_logo/ginvoice.jpg";
 import constructiveSolutionsLogo from "./assets/work_logo/constructive_solutions.png";
-
 
 // =====================================================
 // SKILLS
@@ -153,7 +149,6 @@ export const SkillsInfo = [
     ],
   },
 ];
-
 
 // =====================================================
 // EXPERIENCE
@@ -253,7 +248,6 @@ export const experiences = [
   },
 ];
 
-
 // =====================================================
 // EDUCATION
 // =====================================================
@@ -281,10 +275,10 @@ export const education = [
 
     desc: "Completed Intermediate in Computer Science (ICS) under BISE Gujranwala, building strong analytical foundations in Mathematics, Physics, and Computer Programming.",
 
-    degree: "BISE Gujranwala — ICS (Intermediate in Computer Science)",
-  },
-
-  {
+Use code with caution.
+degree: "BISE Gujranwala — ICS (Intermediate in Computer Science)",
+},
+{
 id: 2,
 img: ghsLogo,
 school: "Govt High School No. 2, Qila Didar Singh, Gujranwala",
@@ -295,14 +289,22 @@ degree: "BISE Gujranwala — Matriculation (Science)",
 },
 ];
 // =====================================================
-// PROJECTS
+// PROJECTS (Full Case-Study Format)
 // =====================================================
 export const projects = [
 {
 id: 0,
-title: "FetalMetrics-AI — Automated Fetal Head Biometry & Reliability System",
+timeline: "Nov – Dec 2026",
+title: "FetalMetrics-AI",
+subtitle: "Automated Fetal Head Biometry & Measurement Reliability System",
 description:
-"End-to-end medical AI platform built on 999 annotated ultrasound images, achieving 95.45% Dice and 92.04% IoU on validation. Engineered a dual-model reliability screening framework achieving 2.27 mm MAE on accepted holdout predictions (reducing measurement error by 46.82%) integrated into a full-stack DICOM ultrasound analysis interface.",
+"End-to-end medical computer vision and clinical decision-support platform trained on 999 annotated ultrasound images, achieving 95.45% Dice and 92.04% IoU on validation with automated dual-model reliability screening.",
+features: [
+"Audited 999 annotated ultrasound images to establish leak-free development and independent holdout partitions",
+"Trained U-Net segmentation models paired with contour extraction and geometric ellipse fitting for automated head biometry",
+"Engineered a dual-model reliability screening framework achieving 2.27 mm MAE on accepted predictions (-46.82% measurement error)",
+"Integrated DICOM image processing, automated biometry calculation, and patient tracking into a FastAPI + Next.js web interface",
+],
 image: healthcareAiLogo,
 tags: [
 "Python",
@@ -312,16 +314,23 @@ tags: [
 "Next.js",
 "SQLite",
 "Medical Computer Vision",
-"Deep Learning",
 ],
 github: "https://github.com/145zameerhassanshah",
 webapp: "",
 },
 {
 id: 1,
-title: "DocForge AI — Enterprise Document Intelligence & RAG Engine",
+timeline: "Oct – Dec 2026",
+title: "DocForge AI",
+subtitle: "Structure-Aware Document Intelligence & RAG Knowledge Engine",
 description:
-"Structure-aware document ingestion and Retrieval-Augmented Generation (RAG) knowledge engine featuring OCR parsing, metadata-preserving chunking across 631 retrieval units (168 sections), and semantic vector search benchmarked using recall@10 and query latency.",
+"Enterprise document ingestion and Retrieval-Augmented Generation (RAG) knowledge engine engineered for high-precision semantic retrieval and structured question answering over complex technical and clinical PDFs.",
+features: [
+"Built multi-format document ingestion with OCR parsing and structure-aware chunking preserving document section hierarchy",
+"Indexed 631 retrieval units across 168 structured sections with rich source metadata preservation",
+"Benchmarked dense vector search across FAISS and ChromaDB using standardized recall@10 and retrieval latency metrics",
+"Enforced deterministic structured-output validation using Pydantic schemas for reliable downstream application integration",
+],
 image: healthcareAiLogo,
 tags: [
 "Python",
@@ -338,9 +347,17 @@ webapp: "",
 },
 {
 id: 2,
-title: "Ordexo (OrderSuite) — Enterprise Resource Planning (ERP) System",
+timeline: "2026",
+title: "Ordexo (OrderSuite) ERP",
+subtitle: "Multi-Module Enterprise Resource Planning & Inventory Platform",
 description:
-"Modular full-stack ERP platform automating end-to-end order lifecycle management, real-time warehouse inventory tracking, automated invoicing, purchasing, and multi-tier Role-Based Access Control (RBAC) through centralized operational dashboards.",
+"Modular full-stack ERP platform automating end-to-end order lifecycle management, real-time warehouse stock synchronization, automated invoicing, purchasing, and multi-tier role permissions.",
+features: [
+"Architected end-to-end sales order processing, purchase order tracking, and real-time warehouse inventory synchronization",
+"Built automated invoicing, tax/discount calculation, and customer billing ledger workflows without data drift",
+"Implemented granular Role-Based Access Control (RBAC) for administrators, warehouse managers, and sales teams",
+"Delivered executive operational dashboards monitoring daily fulfillment status, low-stock alerts, and revenue analytics",
+],
 image: orderManagementLogo,
 tags: [
 "Next.js",
@@ -356,9 +373,17 @@ webapp: "https://weorder.wcipk.com/",
 },
 {
 id: 3,
-title: "Tahzeel Services — UAE Bilingual Government & Corporate Portal",
+timeline: "2025 – 2026",
+title: "Tahzeel Services (UAE)",
+subtitle: "Bilingual Government & Corporate Services Commercial Portal",
 description:
-"Live English/Arabic Dubai multi-service commercial platform spanning 13 core government and corporate divisions (50+ services, including Amer, Tasheel/MOHRE, DED Business Setup, PRO, and Notary). Engineered dynamic service landing pages, lead-routing workflows, and a centralized back-office admin panel.",
+"Live English/Arabic Dubai multi-service commercial platform spanning 13 core government and corporate divisions (50+ services, including Amer, Tasheel/MOHRE, DED Business Setup, PRO, and Dubai Notary).",
+features: [
+"Engineered dynamic bilingual (English/Arabic) service landing pages across 13 regulatory and corporate service divisions",
+"Built a centralized back-office admin panel managing 50+ services, FAQs, blog articles, testimonials, and regional content",
+"Implemented validation-hardened application forms and automated client inquiry/lead routing workflows",
+"Deployed and maintained live production infrastructure supporting active Dubai commercial operations",
+],
 image: tahzeelLogo,
 tags: [
 "Laravel",
@@ -370,13 +395,21 @@ tags: [
 "Admin Panel",
 ],
 github: "https://github.com/145zameerhassanshah/Tahzeel",
-webapp: "https://tahzeel.ae",
+webapp: "tahzeel.ae",
 },
 {
 id: 4,
-title: "EzeCare — AI-Assisted Healthcare Queue & Appointment System",
+timeline: "2026",
+title: "EzeCare AI",
+subtitle: "AI-Assisted Healthcare Queue & Appointment Management System",
 description:
-"Full-stack healthcare management platform with dedicated patient, doctor, and admin portals. Includes live queue management, appointment scheduling, follow-up tracking, AI-assisted symptom intake, and intelligent doctor routing.",
+"Full-stack clinic operations platform combining real-time patient queue management and dedicated role-based portals with conversational AI symptom intake and intelligent doctor routing.",
+features: [
+"Built dedicated portals for patients, doctors, and clinic administrators with JWT role-based authentication",
+"Engineered live appointment scheduling, token queue tracking, medical records, and automated follow-up workflows",
+"Integrated OpenAI-assisted symptom assessment to streamline conversational patient intake and specialist routing",
+"Designed modular NestJS REST APIs with MongoDB persistence for clinical scheduling and visit history",
+],
 image: healthcareQmsLogo,
 tags: [
 "TypeScript",
@@ -392,9 +425,17 @@ webapp: "",
 },
 {
 id: 5,
-title: "SpellBee — Dynamic Competition & Assessment Platform",
+timeline: "2025 – 2026",
+title: "SpellBee Platform",
+subtitle: "Dynamic Multi-Role Competition & Online Assessment System",
 description:
-"Full-stack competition and online assessment platform featuring multi-tier role-based dashboards (admins, coordinators, judges, and participants), automated round progression, timed test attempts, real-time scoring, and centralized administrative controls.",
+"Full-stack competition and online testing platform featuring separate role-based dashboards for administrators, coordinators, judges, and participants.",
+features: [
+"Engineered multi-tier role-based dashboards controlling competition creation, round levels, schedules, and time limits",
+"Built timed online assessment flows with automated attempt tracking, evaluation logic, and instant scoring",
+"Implemented participant registration, round progression workflows, and real-time performance leaderboards",
+"Delivered centralized administrative reporting for monitoring attempts, evaluating submissions, and managing results",
+],
 image: competitionLogo,
 tags: [
 "MongoDB",
@@ -403,7 +444,6 @@ tags: [
 "Node.js",
 "MERN Stack",
 "Laravel",
-"REST APIs",
 "RBAC",
 ],
 github: "https://github.com/145zameerhassanshah/spell-be-competiton",
@@ -411,9 +451,17 @@ webapp: "https://spell.asmmr.org/",
 },
 {
 id: 6,
-title: "Healthcare Readmission Risk Prediction Pipeline",
+timeline: "2026",
+title: "Healthcare Readmission Risk ML",
+subtitle: "Clinical Predictive Analytics on 101,766 Hospital Encounters",
 description:
-"End-to-end clinical machine learning pipeline analyzing 101,766 hospital encounters (50 clinical features) from the Diabetes 130-US Hospitals dataset to predict 30-day early readmission. Includes stratified splitting, ColumnTransformer preprocessing, model benchmarking (0.6595 ROC-AUC), SQLite analytics, and Joblib persistence.",
+"End-to-end clinical machine learning and SQL analytics pipeline predicting 30-day early hospital readmission from the Diabetes 130-US Hospitals dataset (50 clinical features).",
+features: [
+"Performed data profiling, missing-value auditing, and stratified train/test splitting across 101,766 hospital encounters",
+"Built reusable Scikit-learn ColumnTransformer preprocessing pipelines and benchmarked classifiers (0.6595 ROC-AUC)",
+"Integrated a relational SQLite healthcare database with analytical SQL queries and Joblib pipeline persistence",
+"Developed a modular Python REST API client with retry logic, timeout handling, and structured error management",
+],
 image: healthcareAiLogo,
 tags: [
 "Python",
@@ -421,17 +469,24 @@ tags: [
 "Pandas",
 "NumPy",
 "SQLite",
-"REST APIs",
 "Joblib",
+"REST APIs",
 ],
 github: "https://github.com/145zameerhassanshah/Healthcare-AI-System",
 webapp: "",
 },
 {
 id: 7,
-title: "CarTradez — Commercial Digital Vehicle Marketplace (Zambia)",
+timeline: "2025",
+title: "CarTradez",
+subtitle: "Commercial Digital Vehicle Marketplace (Zambia)",
 description:
-"Full-stack online vehicle marketplace enabling buyers and sellers to list, filter, compare specifications, and manage enquiries across new and used vehicles.",
+"Full-stack automotive marketplace enabling dealers and private buyers to list, filter, compare specifications, and connect across new and used vehicles.",
+features: [
+"Built dynamic vehicle listing management with multi-image galleries and detailed technical specifications",
+"Implemented multi-criteria search filtering and side-by-side vehicle comparison tools",
+"Engineered buyer–seller inquiry workflows and responsive browsing across mobile and desktop",
+],
 image: carTradezLogo,
 tags: [
 "MongoDB",
@@ -447,9 +502,16 @@ webapp: "https://cartradez.com/",
 },
 {
 id: 8,
-title: "GInvoice — Centralized Billing & Invoicing Platform",
+timeline: "2025",
+title: "GInvoice Admin",
+subtitle: "Centralized Billing, Invoicing & Financial Reporting System",
 description:
-"Automated invoicing and accounts-receivable platform managing client ledgers, tax and discount rules, partial payments, overdue tracking, and real-time financial reporting.",
+"Automated invoicing and accounts-receivable platform built to replace manual spreadsheet accounting with real-time client ledgers and cash-flow analytics.",
+features: [
+"Engineered automated invoice generation with configurable tax, discount, and partial-payment rules",
+"Built client ledger tracking, overdue payment alerts, and role-based staff access controls",
+"Created real-time financial summary dashboards and exportable revenue reports",
+],
 image: ginvoiceLogo,
 tags: [
 "Laravel",
@@ -464,9 +526,16 @@ webapp: "https://ginvoice.ghani.co/",
 },
 {
 id: 9,
-title: "MHOW — House of Wisdom Community & Donation Platform",
+timeline: "2024 – 2025",
+title: "MHOW Platform",
+subtitle: "Community Outreach, Events & Online Donation Portal",
 description:
-"Digital platform engineered to manage events, online donation workflows, volunteer registration, email notifications, and dynamic content administration.",
+"Digital community platform engineered to coordinate charitable campaigns, online donations, volunteer registrations, and dynamic event publishing.",
+features: [
+"Built online donation collection flows, campaign tracking, and automated email confirmations",
+"Developed volunteer registration management and dynamic event/news content administration",
+"Designed a responsive frontend paired with a secure Laravel administrative dashboard",
+],
 image: mhowLogo,
 tags: [
 "Laravel",
@@ -480,9 +549,15 @@ webapp: "https://mhow.org/",
 },
 {
 id: 10,
-title: "Constructive Solutions — Construction & Project Management Portal",
+timeline: "2024",
+title: "Constructive Solutions",
+subtitle: "Enterprise Construction & Project Showcase Portal",
 description:
-"Modern corporate web platform showcasing construction engineering services, project portfolios, client testimonials, and project inquiry workflows.",
+"Corporate engineering and construction platform showcasing project portfolios, service capabilities, client testimonials, and project consultation inquiries.",
+features: [
+"Developed modular service pages and interactive project portfolio showcases",
+"Integrated client inquiry routing and dynamic backend content management",
+],
 image: constructiveSolutionsLogo,
 tags: [
 "Next.js",
@@ -497,9 +572,15 @@ webapp: "https://www.constructivesolutions.io/",
 },
 {
 id: 11,
-title: "TSMS — Enterprise IT Solutions Portal",
+timeline: "2024",
+title: "TSMS",
+subtitle: "Enterprise IT Solutions & Software Services Portal",
 description:
-"Full-stack corporate portal designed to showcase custom software services, digital solutions, client case studies, and lead generation workflows.",
+"Full-stack corporate website showcasing custom software engineering services, digital transformation offerings, case studies, and client lead capture.",
+features: [
+"Built dynamic service catalogs, case-study showcases, and client testimonial management",
+"Implemented responsive UI components and lead-generation inquiry forms",
+],
 image: tsmsLogo,
 tags: [
 "Laravel",
