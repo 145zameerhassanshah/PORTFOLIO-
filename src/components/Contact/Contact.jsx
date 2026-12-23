@@ -27,7 +27,7 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        "service_fr0lv7c",
+        "service_hi98wpf",
         "template_3le3x2v",
         form.current,
         "V1thHqh9BGHeOumtV"
@@ -180,7 +180,7 @@ const Contact = () => {
                   <input
                     type="text"
                     name="user_name"
-                    placeholder="e.g. Enter your name"
+                    placeholder=" Enter your name"
                     required
                     className="w-full px-4 py-3 rounded-xl bg-[#08070f] text-white text-sm border border-gray-800 focus:outline-none focus:border-purple-500 transition-colors"
                   />
