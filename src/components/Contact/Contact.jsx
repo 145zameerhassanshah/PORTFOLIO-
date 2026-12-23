@@ -94,7 +94,7 @@ const Contact = () => {
                   href={`mailto:${emailAddress}`}
                   className="text-xs font-semibold px-3.5 py-2 rounded-lg bg-[#1e1830] text-purple-300 border border-purple-500/30 hover:bg-purple-600 hover:text-white transition-colors"
                 >
-                  Open Mail App &nearr;
+                  Open Mail App 
                 </a>
                 <button
                   type="button"
@@ -120,7 +120,7 @@ const Contact = () => {
                 +92 308 4650834
               </a>
               <p className="text-gray-400 text-xs mt-1">
-                Available on WhatsApp &amp; direct international call
+                Available on WhatsApp & direct international call
               </p>
             </div>
 
@@ -133,7 +133,7 @@ const Contact = () => {
                 Gujranwala, Pakistan
               </p>
               <p className="text-emerald-400 text-xs font-medium mt-1">
-                ● Open to International Relocation &amp; Remote Roles
+                ● Open to International Relocation & Remote Roles
               </p>
 
               <div className="flex gap-3 mt-4 pt-4 border-t border-gray-800/80">
@@ -143,7 +143,7 @@ const Contact = () => {
                   rel="noopener noreferrer"
                   className="flex-1 text-center text-xs font-semibold py-2 rounded-lg bg-gray-900 hover:bg-[#1e1830] text-gray-200 border border-gray-700 hover:border-purple-500/50 transition-colors"
                 >
-                  LinkedIn &nearr;
+                  LinkedIn 
                 </a>
                 <a
                   href="https://github.com"
@@ -151,7 +151,7 @@ const Contact = () => {
                   rel="noopener noreferrer"
                   className="flex-1 text-center text-xs font-semibold py-2 rounded-lg bg-gray-900 hover:bg-[#1e1830] text-gray-200 border border-gray-700 hover:border-purple-500/50 transition-colors"
                 >
-                  GitHub;
+                  GitHub
                 </a>
               </div>
             </div>
