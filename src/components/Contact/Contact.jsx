@@ -138,7 +138,7 @@ const Contact = () => {
 
               <div className="flex gap-3 mt-4 pt-4 border-t border-gray-800/80">
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/zameer-hassan-shah/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 text-center text-xs font-semibold py-2 rounded-lg bg-gray-900 hover:bg-[#1e1830] text-gray-200 border border-gray-700 hover:border-purple-500/50 transition-colors"
@@ -146,7 +146,7 @@ const Contact = () => {
                   LinkedIn 
                 </a>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/145zameerhassanshah"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 text-center text-xs font-semibold py-2 rounded-lg bg-gray-900 hover:bg-[#1e1830] text-gray-200 border border-gray-700 hover:border-purple-500/50 transition-colors"
