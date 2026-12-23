@@ -285,7 +285,6 @@ export const education = [
   },
 
   {
-Use code with caution.
 id: 2,
 img: ghsLogo,
 school: "Govt High School No. 2, Qila Didar Singh, Gujranwala",
@@ -371,7 +370,7 @@ tags: [
 "Admin Panel",
 ],
 github: "https://github.com/145zameerhassanshah/Tahzeel",
-webapp: "tahzeel.ae",
+webapp: "https://tahzeel.ae",
 },
 {
 id: 4,
