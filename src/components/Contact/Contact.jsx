@@ -151,7 +151,7 @@ const Contact = () => {
                   rel="noopener noreferrer"
                   className="flex-1 text-center text-xs font-semibold py-2 rounded-lg bg-gray-900 hover:bg-[#1e1830] text-gray-200 border border-gray-700 hover:border-purple-500/50 transition-colors"
                 >
-                  GitHub &nearr;
+                  GitHub;
                 </a>
               </div>
             </div>
@@ -180,7 +180,7 @@ const Contact = () => {
                   <input
                     type="text"
                     name="user_name"
-                    placeholder="e.g. Sarah Mueller"
+                    placeholder="e.g. Enter your name"
                     required
                     className="w-full px-4 py-3 rounded-xl bg-[#08070f] text-white text-sm border border-gray-800 focus:outline-none focus:border-purple-500 transition-colors"
                   />
@@ -242,4 +242,3 @@ const Contact = () => {
 };
 
 export default Contact;
-
