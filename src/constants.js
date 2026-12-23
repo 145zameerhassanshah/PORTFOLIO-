@@ -274,8 +274,6 @@ export const education = [
     grade: "A",
 
     desc: "Completed Intermediate in Computer Science (ICS) under BISE Gujranwala, building strong analytical foundations in Mathematics, Physics, and Computer Programming.",
-
-Use code with caution.
 degree: "BISE Gujranwala — ICS (Intermediate in Computer Science)",
 },
 {
