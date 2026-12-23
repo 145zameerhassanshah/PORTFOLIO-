@@ -26,19 +26,16 @@ const About = () => {
 
           {/* Professional Identity */}
           <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-5 text-[#8245ec] leading-tight">
-
             <span className="text-white">
-              I am an&nbsp;
+              I am a&nbsp;
             </span>
 
             <ReactTypingEffect
               text={[
-                'AI & Data Science Engineer',
-                'Machine Learning Engineer',
-                'AI Engineer',
-                'Software Engineer',
-                'Full-Stack Developer',
-                'Technology Enthusiast',
+                'Full-Stack Software Engineer',
+                'Applied AI & ML Engineer',
+                'Custom ERP & Backend Architect',
+                'LLM & RAG Systems Developer',
               ]}
               speed={70}
               eraseSpeed={40}
@@ -48,54 +45,44 @@ const About = () => {
                 <span className="text-[#8245ec]">{cursor}</span>
               )}
             />
-
           </h3>
 
-          {/* About Me */}
-          <p className="text-base sm:text-lg md:text-lg text-gray-300 mb-6 mt-6 leading-relaxed">
-
-            I am an Information Technology graduate and Artificial Intelligence
-            Intern at Brackets Pvt. Ltd. under the Punjab Government's Chief
-            Minister IT Internship Program (CMITP). My current focus is on
-            Artificial Intelligence, Data Science, Machine Learning, and
-            intelligent software systems.
-
+          {/* About Me - Commercial & Technical Ownership */}
+          <p className="text-base sm:text-lg md:text-lg text-gray-300 mb-5 mt-6 leading-relaxed">
+            I am a <strong className="text-white">Full-Stack Software Engineer</strong> and{' '}
+            <strong className="text-white">Applied AI Developer</strong> with{' '}
+            <strong className="text-white">3+ years of commercial experience</strong> architecting
+            custom Enterprise Resource Planning (ERP) platforms, live GCC multi-service portals,
+            and production-ready AI systems.
           </p>
 
-          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-8 leading-relaxed">
-
-            I work with Python, SQL, data analysis, machine learning,
-            statistical analysis, data preprocessing, and visualization,
-            while leveraging my background in full-stack software engineering
-            to build practical, scalable, and data-driven applications.
-            I am particularly interested in applying AI and machine learning
-            to real-world problems, especially healthcare and intelligent
-            decision-support systems.
-
+          {/* Tech Stack & Production Delivery */}
+          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-5 leading-relaxed">
+            I take end-to-end engineering ownership—from relational and NoSQL database design,{' '}
+            <span className="text-gray-200">Laravel, Next.js, NestJS, and MERN</span> backend
+            architecture, and <span className="text-gray-200">Python, PyTorch, and FastAPI</span>{' '}
+            machine learning pipelines to containerized{' '}
+            <span className="text-gray-200">Docker &amp; Linux VPS</span> deployments.
           </p>
 
-          {/* Career / Research Direction */}
+          {/* AI Research & Impact Direction */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 leading-relaxed">
-
-            My long-term goal is to contribute to impactful AI research and
-            engineering, develop intelligent technology for real-world
-            challenges, and grow into a technology leader capable of bridging
-            research, engineering, and innovation.
-
+            My work bridges scalable enterprise software with reliable AI—building{' '}
+            <span className="text-gray-200">Retrieval-Augmented Generation (RAG)</span> engines,
+            structured-output LLM workflows, and medical computer vision models designed for
+            measurable real-world impact.
           </p>
 
           {/* ================= BUTTONS ================= */}
-
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
 
             {/* CV */}
             <a
-              href="/Zameer_hassan_cv.pdf"
-              download="Zameer_hassan_cv.pdf"
+              href="/Zameer_Hassan_Shah_CV.pdf"
+              download="Zameer_Hassan_Shah_CV.pdf"
               className="inline-block text-white py-3 px-8 rounded-full text-base sm:text-lg font-bold transition duration-300 transform hover:scale-105"
               style={{
-                background:
-                  'linear-gradient(90deg, #8245ec, #a855f7)',
+                background: 'linear-gradient(90deg, #8245ec, #a855f7)',
                 boxShadow:
                   '0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 30px #8245ec',
               }}
@@ -115,9 +102,7 @@ const About = () => {
 
         </div>
 
-
         {/* ================= RIGHT SIDE ================= */}
-
         <div className="md:w-[45%] flex justify-center md:justify-end">
 
           <Tilt
@@ -132,7 +117,7 @@ const About = () => {
 
             <img
               src={profileImage}
-              alt="Zameer Hassan Shah - AI and Data Science Engineer"
+              alt="Zameer Hassan Shah - Full-Stack Software & Applied AI Engineer"
               className="w-full h-full rounded-full object-cover drop-shadow-[0_10px_20px_rgba(130,69,236,0.5)]"
             />
 
