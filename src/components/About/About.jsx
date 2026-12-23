@@ -47,30 +47,24 @@ const About = () => {
             />
           </h3>
 
-          {/* About Me - Commercial & Technical Ownership */}
-          <p className="text-base sm:text-lg md:text-lg text-gray-300 mb-5 mt-6 leading-relaxed">
-            I am a <strong className="text-white">Full-Stack Software Engineer</strong> and{' '}
-            <strong className="text-white">Applied AI Developer</strong> with{' '}
-            <strong className="text-white">3+ years of commercial experience</strong> architecting
-            custom Enterprise Resource Planning (ERP) platforms, live GCC multi-service portals,
-            and production-ready AI systems.
+          {/* About Me */}
+          <p className="text-base sm:text-lg md:text-lg text-gray-300 mb-6 mt-6 leading-relaxed">
+            I am a Full-Stack Software Engineer and Applied AI Developer with 3+ years of
+            commercial experience architecting custom Enterprise Resource Planning (ERP)
+            platforms, live GCC multi-service portals, and production-ready AI systems.
           </p>
 
-          {/* Tech Stack & Production Delivery */}
-          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-5 leading-relaxed">
-            I take end-to-end engineering ownership—from relational and NoSQL database design,{' '}
-            <span className="text-gray-200">Laravel, Next.js, NestJS, and MERN</span> backend
-            architecture, and <span className="text-gray-200">Python, PyTorch, and FastAPI</span>{' '}
-            machine learning pipelines to containerized{' '}
-            <span className="text-gray-200">Docker &amp; Linux VPS</span> deployments.
+          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-8 leading-relaxed">
+            I take end-to-end engineering ownership—from relational and NoSQL database design,
+            Laravel, Next.js, NestJS, and MERN backend architecture, and Python, PyTorch, and
+            FastAPI machine learning pipelines to containerized Docker and Linux VPS deployments.
           </p>
 
-          {/* AI Research & Impact Direction */}
+          {/* Career / Research Direction */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 leading-relaxed">
-            My work bridges scalable enterprise software with reliable AI—building{' '}
-            <span className="text-gray-200">Retrieval-Augmented Generation (RAG)</span> engines,
-            structured-output LLM workflows, and medical computer vision models designed for
-            measurable real-world impact.
+            My work bridges scalable enterprise software with reliable AI—building
+            Retrieval-Augmented Generation (RAG) engines, structured-output LLM workflows, and
+            medical computer vision models designed for measurable real-world impact.
           </p>
 
           {/* ================= BUTTONS ================= */}
@@ -78,11 +72,12 @@ const About = () => {
 
             {/* CV */}
             <a
-              href="/Zameer_Hassan_Shah_CV.pdf"
-              download="Zameer_Hassan_Shah_CV.pdf"
+              href="/Zameer_hassan_cv.pdf"
+              download="Zameer_hassan_cv.pdf"
               className="inline-block text-white py-3 px-8 rounded-full text-base sm:text-lg font-bold transition duration-300 transform hover:scale-105"
               style={{
-                background: 'linear-gradient(90deg, #8245ec, #a855f7)',
+                background:
+                  'linear-gradient(90deg, #8245ec, #a855f7)',
                 boxShadow:
                   '0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 30px #8245ec',
               }}
