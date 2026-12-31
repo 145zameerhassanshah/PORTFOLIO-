@@ -42,7 +42,7 @@ export default function Navbar() {
       }}
     >
       <div className="wrap bar">
-        <a href="#about" className="brand" onClick={() => setOpen(false)}>
+        <a href="#home" className="brand" onClick={() => setOpen(false)}>
           <span>&lt;/&gt;</span> Zameer<span>.</span>
         </a>
         <button

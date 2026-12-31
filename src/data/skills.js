@@ -1,17 +1,50 @@
 export default [
   {
-    title: "Business software & APIs",
+    title: "Computer vision & machine learning",
+    example:
+      "For FetalMetrics-AI, I audited 999 annotated ultrasound images and combined segmentation with ellipse fitting. The system flags cases where two models disagree.",
+    skills: [
+      "PyTorch",
+      "OpenCV",
+      "TensorFlow",
+      "scikit-learn",
+      "NumPy",
+      "pandas",
+      "FastAPI",
+      "Jupyter",
+    ],
+  },
+  {
+    title: "Generative AI & retrieval",
+    example:
+      "In DocForge AI, I preserved section headings during PDF extraction and compared how quickly and accurately two search engines retrieved relevant passages.",
+    skills: [
+      "OCR",
+      "RAG",
+      "Embeddings",
+      "FAISS",
+      "ChromaDB",
+      "Pydantic",
+      "LLM integration",
+    ],
+  },
+  {
+    title: "ERP & business automation",
     example:
       "In Ordexo, I connected sales orders, warehouse stock and invoicing through role-based workflows for sales, inventory and admin teams.",
     skills: [
-      "Laravel",
-      "NestJS",
-      "Node.js",
-      "Express.js",
-      "REST APIs",
-      "MVC",
-      "RBAC",
+      "Order management",
+      "Procurement",
+      "Inventory",
+      "Billing",
+      "Reporting",
     ],
+  },
+  {
+    title: "Backend engineering",
+    example:
+      "I design REST APIs around user permissions. For EzeCare, patients, doctors and administrators have different access to appointment and visit records.",
+    skills: ["Laravel", "NestJS", "Express.js", "FastAPI", "REST APIs", "RBAC"],
   },
   {
     title: "Web interfaces",
@@ -32,35 +65,6 @@ export default [
     example:
       "I design relational schemas for case tracking and document models for scheduling, visit histories and business records.",
     skills: ["MySQL", "MongoDB", "SQLite", "Mongoose", "SQLAlchemy"],
-  },
-  {
-    title: "Computer vision & ML",
-    example:
-      "For FetalMetrics-AI, I audited 999 annotated ultrasound images and combined segmentation with ellipse fitting. The system flags cases where two models disagree.",
-    skills: [
-      "PyTorch",
-      "OpenCV",
-      "TensorFlow",
-      "scikit-learn",
-      "NumPy",
-      "pandas",
-      "FastAPI",
-      "Jupyter",
-    ],
-  },
-  {
-    title: "Document AI & retrieval",
-    example:
-      "In DocForge AI, I preserved section headings during PDF extraction and compared how quickly and accurately two search engines retrieved relevant passages.",
-    skills: [
-      "OCR",
-      "RAG",
-      "Embeddings",
-      "FAISS",
-      "ChromaDB",
-      "Pydantic",
-      "LLM integration",
-    ],
   },
   {
     title: "Deployment & operations",

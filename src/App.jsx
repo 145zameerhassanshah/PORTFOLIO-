@@ -18,6 +18,14 @@ export default function App({ data = portfolio }) {
       <Navbar />
       <main id="main">
         <About profile={profile} />
+        <section className="wrap bio" id="about">
+          <h2 className="eyebrow">About me</h2>
+          <div>
+            {profile.about.map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+          </div>
+        </section>
         <Work projects={projects} />
         <Experience jobs={experience} />
         <Skills groups={skills} />

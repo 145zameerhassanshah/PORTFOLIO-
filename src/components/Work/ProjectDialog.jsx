@@ -25,7 +25,7 @@ export default function ProjectDialog({ project: p, close }) {
         </small>
         <h3 id="project-title">{p.title}</h3>
         <p>{p.description}</p>
-        <h4>Implementation</h4>
+        <h4>My contributions</h4>
         <ul>
           {p.features.map((feature) => (
             <li key={feature}>{feature}</li>

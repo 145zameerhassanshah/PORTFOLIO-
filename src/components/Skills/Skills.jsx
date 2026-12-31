@@ -1,7 +1,7 @@
 import Section from "../ui/Section";
 export default function Skills({ groups }) {
   return (
-    <Section id="skills" label="Technical skills" title="What I build">
+    <Section id="skills" label="Technical skills" title="Engineering expertise">
       {groups.map((group) => (
         <div className="row" key={group.title}>
           <h3>{group.title}</h3>

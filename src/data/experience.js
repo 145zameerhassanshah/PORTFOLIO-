@@ -5,8 +5,9 @@ export default [
     company: "Ghani Branding Agency",
     date: "Oct 2025 – Present",
     contributions: [
-      "Own delivery of client web applications, from designing MySQL and MongoDB data models to building REST APIs and the React interfaces that use them.",
-      "Manage releases on Linux servers and Vercel, maintain Docker Compose environments and troubleshoot production issues.",
+      "Lead development of client web applications, translating business requirements into database schemas, REST APIs and user interfaces.",
+      "Build backend services with Laravel and Node.js, and connect them to React and Next.js applications backed by MySQL or MongoDB.",
+      "Manage releases on Linux servers and Vercel. Maintain Docker Compose configurations, troubleshoot production issues and manage server access.",
     ],
     skills: ["Laravel", "Next.js", "TypeScript", "Node.js", "Docker"],
   },
@@ -16,8 +17,9 @@ export default [
     company: "Brackets Pvt. Ltd. · CMITP Batch 2",
     date: "Jul – Dec 2026",
     contributions: [
-      "Prepared image datasets, trained and evaluated computer vision models, and exposed predictions through FastAPI endpoints.",
-      "Compared FAISS and ChromaDB for document retrieval. Added schema validation, retries and checkpoints so interrupted processing jobs could resume.",
+      "Prepared image datasets, trained segmentation models and evaluated predictions for ultrasound measurement research.",
+      "Connected Python inference pipelines to FastAPI endpoints and added checks for inconsistent model predictions.",
+      "Compared FAISS and ChromaDB for document retrieval. Added structured output validation, retries and checkpoints so interrupted jobs could resume.",
     ],
     skills: ["Python", "PyTorch", "OpenCV", "FastAPI", "Pydantic"],
   },

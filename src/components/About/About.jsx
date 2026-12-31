@@ -28,7 +28,7 @@ const stack = [
 ];
 export default function About({ profile: p }) {
   return (
-    <section id="about">
+    <section id="home">
       <div className="wrap hero">
         <div className="intro">
           <div className="status">
@@ -43,6 +43,9 @@ export default function About({ profile: p }) {
           </h1>
           <p className="role">
             {p.role} <span>&amp; {p.specialty}</span>
+          </p>
+          <p className="focus-line">
+            Enterprise software · AI · ERP &amp; SaaS
           </p>
           <p className="summary">{p.intro}</p>
           <div className="actions">
