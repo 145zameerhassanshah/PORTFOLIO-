@@ -10,5 +10,5 @@ export default {
   location: "Gujranwala, Pakistan",
   availability: "Open to remote work & relocation",
   intro:
-    "I build business software and applied AI systems, from inventory and billing platforms to computer vision tools for healthcare.",
+    "For over three years, I’ve built web applications for teams managing orders, inventory and client cases. I also develop computer vision tools for ultrasound research.",
 };

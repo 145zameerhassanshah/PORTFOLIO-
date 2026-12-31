@@ -241,3 +241,37 @@ dialog ul {
     width: 100%;
   }
 }
+.contributions {
+  padding-left: 1.1rem;
+  color: var(--muted);
+  max-width: 69ch;
+  margin: 14px 0 18px;
+}
+.contributions li {
+  padding-left: 0.35rem;
+  margin-bottom: 8px;
+}
+.contributions li::marker {
+  color: var(--accent);
+}
+.row .example {
+  margin: 0 0 14px;
+  max-width: 69ch;
+}
+#skills h3 {
+  padding-right: 20px;
+}
+#skills .row {
+  align-items: start;
+}
+#experience .tags span,
+#skills .tags span {
+  padding: 4px 10px;
+  font-size: 0.79rem;
+}
+@media (max-width: 700px) {
+  .contributions,
+  .row .example {
+    font-size: 0.94rem;
+  }
+}
