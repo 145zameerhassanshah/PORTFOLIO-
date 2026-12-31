@@ -1,26 +1,236 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-* {
-    font-family: "Poppins", sans-serif;
-}
-
-html {
+@import "@fontsource-variable/manrope/index.css";
+@import "./styles/hero.css";
+@import "./styles/sections.css";
+:root {
+  color-scheme: dark;
+  --bg: #090b12;
+  --panel: #10131e;
+  --ink: #f6f7ff;
+  --muted: #a9b0c3;
+  --accent: #a2adff;
+  --line: #252936;
+  --radius: 18px;
+  font:
+    16px/1.65 "Manrope Variable",
+    sans-serif;
+  color: var(--ink);
+  background: var(--bg);
   scroll-behavior: smooth;
+  scroll-padding-top: 82px;
 }
-
-@layer utilities {
-    .clip-path-custom {
-      clip-path: polygon(0 0, 100% 0, 100% 98%, 75% 95%, 0 100%);
-    }
-    .clip-path-custom-2 {
-        clip-path: polygon(0 0, 100% 0, 100% 98%, 25% 95%, 0 100%);
-      }
-    .clip-path-custom-3 {
-        clip-path: polygon(0 0, 100% 0, 100% 98%, 75% 96%, 0 100%);
-      }
+* {
+  box-sizing: border-box;
+}
+body,
+p,
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+a,
+button {
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+a:hover,
+button:hover,
+h1 span,
+h2 span,
+.role span,
+strong {
+  color: var(--accent);
+}
+:focus-visible {
+  outline: 3px solid #77eed2;
+  outline-offset: 5px;
+}
+.skip {
+  position: fixed;
+  left: 8px;
+  top: -100px;
+  z-index: 50;
+  background: var(--panel);
+  padding: 10px;
+}
+.skip:focus {
+  top: 8px;
+}
+.wrap {
+  width: min(1160px, 88%);
+  margin-inline: auto;
+}
+p,
+small,
+footer {
+  color: var(--muted);
+}
+.button,
+.actions,
+.social,
+.bar,
+nav,
+footer,
+footer a,
+.brand,
+.status,
+.social small,
+.tags,
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.button {
+  justify-content: center;
+  font-weight: 750;
+  font-size: 0.93rem;
+  letter-spacing: -0.015em;
+  border: 1px solid #414654;
+  border-radius: 10px;
+  padding: 0 21px;
+  min-height: 52px;
+  gap: 10px;
+}
+.button:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+.button svg {
+  font-size: 1.2em;
+}
+.primary,
+.primary:hover {
+  background: var(--accent);
+  color: #090d22;
+  border-color: transparent;
+}
+.primary:hover {
+  background: #c4caff;
+}
+.actions {
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+header {
+  position: sticky;
+  top: 0;
+  background: #090b12f5;
+  z-index: 10;
+  border-bottom: 1px solid var(--line);
+}
+.bar,
+footer {
+  justify-content: space-between;
+  height: 82px;
+}
+.brand {
+  gap: 0;
+  font-size: 1.45rem;
+  font-weight: 850;
+  letter-spacing: -0.055em;
+}
+.brand span {
+  color: var(--accent);
+}
+.brand span:first-child {
+  letter-spacing: -0.16em;
+  margin-right: 13px;
+  font: 800 24px monospace;
+  letter-spacing: -0.15em;
+}
+nav {
+  gap: clamp(16px, 2.5vw, 38px);
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: #bdc2d2;
+}
+nav a[aria-current] {
+  color: var(--accent);
+}
+.compact {
+  min-height: 42px;
+  font-size: 0.9rem;
+  padding: 0 17px;
+}
+.menu {
+  display: none;
+}
+footer {
+  font-size: 0.87rem;
+}
+@media (max-width: 850px) {
+  .bar {
+    height: 68px;
   }
-  
+  .menu {
+    display: grid;
+    place-items: center;
+    order: 3;
+    width: 36px;
+    height: 44px;
+    font-size: 23px;
+  }
+  .compact {
+    margin-left: auto;
+    min-height: 38px;
+    padding: 0 11px;
+  }
+  .brand {
+    font-size: 1.22rem;
+  }
+  nav {
+    display: none;
+  }
+  nav.open {
+    display: grid;
+    position: absolute;
+    inset: 100% 0 auto;
+    padding: 16px 6%;
+    background: var(--panel);
+    gap: 0;
+    box-shadow: 0 20px 35px #0006;
+  }
+  nav a {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+}
+@media (max-width: 540px) {
+  .button:not(.compact) {
+    font-size: 0.82rem;
+    padding: 0 13px;
+    gap: 6px;
+    min-height: 47px;
+  }
+  .actions {
+    gap: 9px;
+  }
+  .wrap {
+    width: 90%;
+  }
+  footer {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
