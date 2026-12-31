@@ -1,15 +1,15 @@
 import { useState } from "react";
-import { FiArrowUpRight, FiChevronDown, FiChevronUp } from "react-icons/fi";
+import { FiArrowRight, FiChevronDown, FiChevronUp } from "react-icons/fi";
 import Section from "../ui/Section";
 import ProjectDialog from "./ProjectDialog";
-import Artwork from "./Artwork";
+const previews = { 0: "/fetal-concept.webp", 2: "/ordexo-concept.webp" };
 export default function Work({ projects }) {
   const [filter, select] = useState("All"),
     [more, expand] = useState(false),
     [current, show] = useState(null);
   const visible =
     filter === "All"
-      ? projects.filter((_, i) => more || i < 3)
+      ? projects.filter((_, i) => more || i < 4)
       : projects.filter((item) => item.category === filter);
   return (
     <Section id="work" label="Portfolio" title="Selected projects">
@@ -32,18 +32,22 @@ export default function Work({ projects }) {
       <div className="grid">
         {visible.map((p) => (
           <article key={p.id}>
-            <Artwork id={p.id} />
+            {previews[p.id] && (
+              <figure>
+                <img src={previews[p.id]} width="539" height="272" alt="" />
+                <figcaption>UI concept</figcaption>
+              </figure>
+            )}
             <div className="body">
-              <small>
-                {p.category} · {p.timeline}
-              </small>
+
               <h3>
                 <button onClick={() => show(p)}>
                   {p.title}
-                  <FiArrowUpRight />
+                  <FiArrowRight />
                 </button>
               </h3>
               <p>{p.subtitle}</p>
+              <small>{p.category} · {p.timeline}</small>
               <div className="tags">
                 {p.tags.slice(0, 3).map((t) => (
                   <span key={t}>{t}</span>
@@ -53,7 +57,7 @@ export default function Work({ projects }) {
           </article>
         ))}
       </div>
-      {filter === "All" && projects.length > 3 && (
+      {filter === "All" && projects.length > 4 && (
         <button
           className="button more"
           onClick={() => {

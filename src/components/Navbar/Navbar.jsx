@@ -1,20 +1,21 @@
 import { useState, useEffect, useRef } from "react";
-import { FiArrowUpRight, FiMenu, FiX } from "react-icons/fi";
+import { FiMenu, FiX } from "react-icons/fi";
 const links = {
-  about: "About",
   work: "Projects",
+  about: "About",
   experience: "Experience",
   skills: "Skills",
   education: "Education",
+  contact: "Contact",
 };
-export default function Navbar() {
+export default function Navbar({ cv }) {
   const [open, setOpen] = useState(false),
     [active, setActive] = useState("about"),
     toggle = useRef(null);
   useEffect(() => {
     const scroll = () =>
       setActive(
-        Object.keys(links)
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2 ? "contact" : Object.keys(links)
           .filter(
             (id) =>
               document.getElementById(id).getBoundingClientRect().top <= 150,
@@ -43,7 +44,7 @@ export default function Navbar() {
     >
       <div className="wrap bar">
         <a href="#home" className="brand" onClick={() => setOpen(false)}>
-          <span>&lt;/&gt;</span> Zameer<span>.</span>
+          ZHS
         </a>
         <button
           className="menu"
@@ -68,11 +69,11 @@ export default function Navbar() {
           ))}
         </nav>
         <a
-          className="button compact"
-          href="#contact"
+          className="button primary compact"
+          href={cv} download
           onClick={() => setOpen(false)}
         >
-          Let’s talk <FiArrowUpRight />
+          Download CV
         </a>
       </div>
     </header>

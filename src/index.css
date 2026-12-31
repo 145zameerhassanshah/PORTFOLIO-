@@ -3,13 +3,13 @@
 @import "./styles/sections.css";
 :root {
   color-scheme: dark;
-  --bg: #090b12;
-  --panel: #10131e;
-  --ink: #f6f7ff;
-  --muted: #a9b0c3;
-  --accent: #a2adff;
-  --line: #252936;
-  --radius: 18px;
+  --bg: #17191C;
+  --panel: #23262A;
+  --ink: #FAF8F3;
+  --muted: #B6B8BD;
+  --accent: #F5B942;
+  --line: #424448;
+  --radius: 5px;
   font:
     16px/1.65 "Manrope Variable",
     sans-serif;
@@ -54,7 +54,7 @@ strong {
   color: var(--accent);
 }
 :focus-visible {
-  outline: 3px solid #77eed2;
+  outline: 3px solid var(--accent);
   outline-offset: 5px;
 }
 .skip {
@@ -99,7 +99,7 @@ footer a,
   font-size: 0.93rem;
   letter-spacing: -0.015em;
   border: 1px solid #414654;
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 0 21px;
   min-height: 52px;
   gap: 10px;
@@ -118,7 +118,7 @@ footer a,
   border-color: transparent;
 }
 .primary:hover {
-  background: #c4caff;
+  background: #ffd477;
 }
 .actions {
   margin-top: 30px;
@@ -127,7 +127,7 @@ footer a,
 header {
   position: sticky;
   top: 0;
-  background: #090b12f5;
+  background: #17191Cf5;
   z-index: 10;
   border-bottom: 1px solid var(--line);
 }
@@ -155,7 +155,7 @@ nav {
   gap: clamp(16px, 2.5vw, 38px);
   font-size: 0.9rem;
   font-weight: 650;
-  color: #bdc2d2;
+  color: var(--ink);
 }
 nav a[aria-current] {
   color: var(--accent);
@@ -171,7 +171,7 @@ nav a[aria-current] {
 footer {
   font-size: 0.87rem;
 }
-@media (max-width: 850px) {
+@media (max-width: 980px) {
   .bar {
     height: 68px;
   }
@@ -233,4 +233,39 @@ footer {
     animation: none !important;
     scroll-behavior: auto !important;
   }
+}
+
+.brand { font-size:1.9rem; font-weight:800 }
+nav.open { max-height:calc(100dvh - 68px); overflow:auto }
+.block,.bio { padding-block:clamp(42px,5vw,76px) }
+.bio { display:grid; grid-template-columns:30% 1fr; align-items:start; border-bottom:1px solid var(--line) }
+.bio p+p { margin-top:1em }
+#work { padding-top:24px; display:grid; grid-template-columns:1fr auto; align-items:center; gap:24px }
+#work .eyebrow,#work h2 span { display:none }
+#work h2 { font-size:clamp(28px,3.4vw,44px); margin:0 }
+#work .filters { margin:0 }
+#work .grid,#work .more { grid-column:1/-1 }
+#work .grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 24px }
+.filters button,.tags span,.close { color:var(--ink); background:var(--panel); border-radius:3px; border-color:var(--line) }
+.filters button:hover,.filters button[aria-pressed=true] { color:var(--accent); background:transparent; border-color:var(--accent) }
+article { background:transparent; border:none; overflow:visible }
+article:not(:has(figure)) { border-top:1px solid var(--line); padding-top:10px }
+article .body { padding:0 }
+article h3 { font-size:clamp(23px,2.2vw,32px); margin:15px 0 5px }
+article button svg { color:var(--accent) }
+article p { margin-bottom:8px; font-size:1rem }
+article .tags { margin-top:12px }
+article figure { margin:0; position:relative }
+figure img { display:block; width:100%; height:auto; border:1px solid #68696a; border-radius:5px }
+figcaption { position:absolute; top:8px; right:8px; background:#17191c; color:white; font-size:11px; padding:3px 8px; border-radius:3px }
+dialog li { color:var(--muted) }
+@media(max-width:980px){
+  #work { display:block }
+  #work .filters { margin:18px 0 }
+}
+@media(max-width:700px){
+  #work .grid,.bio { grid-template-columns:1fr }
+  .filters button { padding:7px 9px }
+  #contact a { overflow-wrap:anywhere; min-width:0 }
+  footer { flex-wrap:wrap; height:auto; padding-block:24px }
 }
