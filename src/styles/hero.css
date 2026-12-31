@@ -1,4 +1,4 @@
-#about {
+#home {
   overflow: hidden;
   background: radial-gradient(ellipse 48% 68% at 76% 44%, #1b2151, transparent);
 }
@@ -210,7 +210,7 @@ p.role {
     font-size: 19px;
     width: 17%;
   }
-  #about {
+  #home {
     background: radial-gradient(
       ellipse 70% 36% at 50% 16%,
       #1b2151,
@@ -240,5 +240,30 @@ p.role {
   }
   .intro .actions {
     margin-top: 22px;
+  }
+}
+.focus-line {
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+  margin-top: 12px;
+  color: #c7cde6;
+  font-weight: 650;
+}
+.bio {
+  padding-block: clamp(40px, 5vw, 70px);
+  border-bottom: 1px solid var(--line);
+}
+.bio h2 {
+  margin: 0 0 22px;
+}
+.bio > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 5vw, 70px);
+}
+@media (max-width: 850px) {
+  .bio > div {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 }
