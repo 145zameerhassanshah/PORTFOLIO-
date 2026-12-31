@@ -1,29 +1,25 @@
 import { useState, useEffect, useRef } from "react";
-import { FiDownload, FiMenu, FiX } from "react-icons/fi";
-import { portfolio } from "../../constants";
-
+import { FiArrowUpRight, FiMenu, FiX } from "react-icons/fi";
 const links = {
-  home: "Home",
   about: "About",
-  skills: "Skills",
   work: "Projects",
   experience: "Experience",
+  skills: "Skills",
   education: "Education",
-  contact: "Contact",
 };
-export default function Navbar({ cv = portfolio.profile.cv }) {
+export default function Navbar() {
   const [open, setOpen] = useState(false),
-    [active, setActive] = useState("home"),
+    [active, setActive] = useState("about"),
     toggle = useRef(null);
   useEffect(() => {
     const scroll = () =>
       setActive(
-        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2 ? "contact" : Object.keys(links)
+        Object.keys(links)
           .filter(
             (id) =>
-              document.getElementById(id)?.getBoundingClientRect().top <= 150,
+              document.getElementById(id).getBoundingClientRect().top <= 150,
           )
-          .pop() || "home",
+          .pop() || "about",
       );
     const close = (e) => {
       if (e.key === "Escape" && open) {
@@ -73,10 +69,10 @@ export default function Navbar({ cv = portfolio.profile.cv }) {
         </nav>
         <a
           className="button compact"
-          href={cv} download
+          href="#contact"
           onClick={() => setOpen(false)}
         >
-          Download CV <FiDownload />
+          Let’s talk <FiArrowUpRight />
         </a>
       </div>
     </header>

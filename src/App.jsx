@@ -15,7 +15,7 @@ export default function App({ data = portfolio }) {
       <a href="#main" className="skip">
         Skip to content
       </a>
-      <Navbar cv={profile.cv} />
+      <Navbar />
       <main id="main">
         <About profile={profile} />
         <section className="wrap bio" id="about">
@@ -26,9 +26,9 @@ export default function App({ data = portfolio }) {
             ))}
           </div>
         </section>
-        <Skills groups={skills} />
         <Work projects={projects} />
         <Experience jobs={experience} />
+        <Skills groups={skills} />
         <Education schools={education} />
         <Contact profile={profile} />
       </main>

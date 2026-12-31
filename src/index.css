@@ -1,15 +1,15 @@
 @import "@fontsource-variable/manrope/index.css";
-
+@import "./styles/hero.css";
 @import "./styles/sections.css";
 :root {
-  color-scheme: light;
-  --bg: #f8f8f4;
-  --panel: #ffffff;
-  --ink: #202124;
-  --muted: #62666d;
-  --accent: #1748ba;
-  --line: #e2e5e9;
-  --radius: 4px;
+  color-scheme: dark;
+  --bg: #090b12;
+  --panel: #10131e;
+  --ink: #f6f7ff;
+  --muted: #a9b0c3;
+  --accent: #a2adff;
+  --line: #252936;
+  --radius: 18px;
   font:
     16px/1.65 "Manrope Variable",
     sans-serif;
@@ -54,7 +54,7 @@ strong {
   color: var(--accent);
 }
 :focus-visible {
-  outline: 3px solid #1748ba;
+  outline: 3px solid #77eed2;
   outline-offset: 5px;
 }
 .skip {
@@ -98,8 +98,8 @@ footer a,
   font-weight: 750;
   font-size: 0.93rem;
   letter-spacing: -0.015em;
-  border: 1px solid #c8cdd2;
-  border-radius: 3px;
+  border: 1px solid #414654;
+  border-radius: 10px;
   padding: 0 21px;
   min-height: 52px;
   gap: 10px;
@@ -114,11 +114,11 @@ footer a,
 .primary,
 .primary:hover {
   background: var(--accent);
-  color: #ffffff;
+  color: #090d22;
   border-color: transparent;
 }
 .primary:hover {
-  background: #172b3d;
+  background: #c4caff;
 }
 .actions {
   margin-top: 30px;
@@ -127,7 +127,7 @@ footer a,
 header {
   position: sticky;
   top: 0;
-  background: #f8f8f4;
+  background: #090b12f5;
   z-index: 10;
   border-bottom: 1px solid var(--line);
 }
@@ -152,10 +152,10 @@ footer {
   letter-spacing: -0.15em;
 }
 nav {
-  gap: clamp(16px, 1.8vw, 38px);
+  gap: clamp(16px, 2.5vw, 38px);
   font-size: 0.9rem;
   font-weight: 650;
-  color: #50565e;
+  color: #bdc2d2;
 }
 nav a[aria-current] {
   color: var(--accent);
@@ -171,7 +171,7 @@ nav a[aria-current] {
 footer {
   font-size: 0.87rem;
 }
-@media (max-width: 1040px) {
+@media (max-width: 850px) {
   .bar {
     height: 68px;
   }
@@ -201,7 +201,7 @@ footer {
     padding: 16px 6%;
     background: var(--panel);
     gap: 0;
-    box-shadow: 0 20px 35px #20212412;
+    box-shadow: 0 20px 35px #0006;
   }
   nav a {
     padding: 12px 0;
@@ -233,66 +233,4 @@ footer {
     animation: none !important;
     scroll-behavior: auto !important;
   }
-}
-
-
-.brand span:first-child { display:none }
-nav a[aria-current] { text-decoration:underline 2px; text-underline-offset:6px }
-.compact,.profile-links a:first-child { background:var(--ink); color:white; border:0 }
-.compact:hover,.profile-links a:first-child:hover { background:var(--accent); color:white }
-nav.open { max-height:calc(100dvh - 70px); overflow:auto }
-.editorial-intro {
-  display:grid;
-  grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);
-  gap:28px 7%;
-  padding-block:clamp(48px,7vw,108px);
-}
-.profile-heading { display:contents }
-.profile-heading img {
-  grid-area:1/2/3/3; width:100%; height:auto; aspect-ratio:4/5;
-  object-fit:cover; object-position:center top; background:#e7e8e4;
-  align-self:center; filter:grayscale(1);
-}
-.profile-heading div { align-self:end }
-h1 { font-size:clamp(54px,7vw,96px); letter-spacing:-.068em; line-height:1; text-wrap:balance }
-.profile-heading p { color:var(--accent); font-size:clamp(17px,1.5vw,23px); font-weight:700; margin-top:20px }
-.profile-statement { max-width:53ch; font-size:1.1rem }
-.profile-meta,.profile-links { display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-top:20px; font-size:.86rem }
-.profile-meta p:last-child:before { content:""; display:inline-block; background:#208054; width:8px; height:8px; border-radius:50%; margin-right:8px }
-.profile-links { margin-top:28px; font-weight:750 }
-.profile-links a { padding:10px 0 }
-.profile-links a:first-child { padding:12px 18px; border-radius:3px }
-.bio { display:grid; grid-template-columns:33% 1fr; align-items:start; padding-block:52px; border-block:1px solid var(--line) }
-.bio h2 { margin:6px 0 20px }
-.bio p+p { margin-top:16px }
-#skills,.project-index { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:5% }
-#skills :is(.eyebrow,h2) { grid-column:1/-1 }
-#skills .row { display:block; margin:0; padding-block:28px }
-#skills h3 { margin-bottom:14px }
-.tags span,.close { background:#e7ebf2; color:#22344f; border-radius:3px }
-.project-entry { display:grid; grid-template-columns:36px 1fr; background:transparent; border:0; border-top:1px solid var(--ink); padding:28px 0 40px; overflow:visible }
-.project-number { color:var(--accent); font:14px/1.7 monospace }
-.project-entry h3 { font-size:clamp(22px,2vw,32px) }
-.project-entry small,dialog li { color:var(--muted) }
-.project-entry p { margin-bottom:14px }
-.project-entry:hover,.project-entry:focus-within { transform:none; color:var(--accent) }
-.project-entry button span { margin-left:10px }
-dialog::backdrop { background:#15192399 }
-#contact { overflow-wrap:anywhere }
-@media(max-width:1040px) {
-  .bar { gap:6px }
-  .compact { font-size:.8rem }
-}
-@media(max-width:800px) {
-  .editorial-intro,.bio,#skills,.project-index { grid-template-columns:1fr }
-  .profile-heading { display:flex; flex-direction:column; align-items:start; gap:22px }
-  .profile-heading div { align-self:start }
-  .profile-heading img { width:126px; aspect-ratio:1; align-self:start }
-  h1 { font-size:clamp(42px,10vw,68px) }
-  .profile-heading p { margin-top:12px }
-  .editorial-intro { gap:16px; padding-block:34px }
-  .profile-statement { font-size:1rem }
-  .profile-links { gap:6px 14px }
-  .block,.bio { padding-block:40px }
-  footer { flex-wrap:wrap; height:auto; padding-block:24px }
 }
