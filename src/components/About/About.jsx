@@ -1,104 +1,84 @@
-import {
-  FiArrowDownRight,
-  FiDownload,
-  FiMapPin,
-  FiGithub,
-  FiLinkedin,
-  FiMail,
-} from "react-icons/fi";
-import {
-  SiReact,
-  SiPython,
-  SiDocker,
-  SiTypescript,
-  SiNextdotjs,
-  SiLaravel,
-  SiNodedotjs,
-  SiPytorch,
-} from "react-icons/si";
-const stack = [
-  ["React", SiReact],
-  ["Next.js", SiNextdotjs],
-  ["TypeScript", SiTypescript],
-  ["Laravel", SiLaravel],
-  ["Node.js", SiNodedotjs],
-  ["Python", SiPython],
-  ["PyTorch", SiPytorch],
-  ["Docker", SiDocker],
-];
-export default function About({ profile: p }) {
+import React from 'react';
+import ReactTypingEffect from 'react-typing-effect';
+import Tilt from 'react-parallax-tilt';
+import profileImage from '../../assets/profile(1)(1).png';
+
+const About = () => {
   return (
-    <section id="home">
-      <div className="wrap hero">
-        <div className="intro">
-          <div className="status">
-            <i />
-            {p.availability}
-          </div>
-          <h1>
-            {p.name.split(" ")[0]}
-            <br />
-            {p.name.split(" ").slice(1).join(" ")}
-            <span>.</span>
+    <section
+      id="about"
+      className="py-4 px-[7vw] md:px-[7vw] lg:px-[20vw] font-sans mt-16 md:mt-24 lg:mt-32"
+    >
+      <div className="flex flex-col-reverse md:flex-row justify-between items-center">
+        {/* Left Side */}
+        <div className="md:w-1/2 text-center md:text-left mt-8 md:mt-0">
+          {/* Greeting */}
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-2 leading-tight">
+            Hi, I am
           </h1>
-          <p className="role">
-            {p.role} <span>&amp; {p.specialty}</span>
+          {/* Name */}
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 leading-tight">
+            Zameer Hassan Shah
+          </h2>
+          {/* Skills Heading with Typing Effect */}
+          <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-4 text-[#8245ec] leading-tight">
+            <span className="text-white">I am a </span>
+            <ReactTypingEffect
+              text={[
+                'Fullstack Developer',
+                'MERN Stack Developer',
+                'Coder',
+              ]}
+              speed={100}
+              eraseSpeed={50}
+              typingDelay={500}
+              eraseDelay={2000}
+              cursorRenderer={(cursor) => (
+                <span className="text-[#8245ec]">{cursor}</span>
+              )}
+            />
+          </h3>
+          {/* About Me Paragraph */}
+          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
+            I am a full-stack developer with over 2 years of experience in building scalable web applications. Skilled in both front-end and back-end development, 
+            I specialize in the Laravel full stack, MERN stack development,
+             and Python programming to create seamless user experiences and efficient, reliable solutions.
           </p>
-          <p className="focus-line">
-            Enterprise software · AI · ERP &amp; SaaS
-          </p>
-          <p className="summary">{p.intro}</p>
-          <div className="actions">
-            <a className="button primary" href="#work">
-              View projects <FiArrowDownRight />
-            </a>
-            <a href={p.cv} download className="button">
-              <FiDownload /> Download CV
-            </a>
-          </div>
-          <div className="social">
-            <a href={p.github} aria-label="GitHub">
-              <FiGithub />
-            </a>
-            <a href={p.linkedin} aria-label="LinkedIn">
-              <FiLinkedin />
-            </a>
-            <a href={"mailto:" + p.email} aria-label="Email">
-              <FiMail />
-            </a>
-            <small>
-              <FiMapPin />
-              {p.location}
-            </small>
-          </div>
+          {/* Resume Button */}
+<a
+  href="/Zameer_Hassan_Shah_CV.pdf"
+  download="Zameer_Hassan_Shah_CV.pdf"
+  className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
+  style={{
+    background: 'linear-gradient(90deg, #8245ec, #a855f7)',
+    boxShadow: '0 0 2px #8245ec, 0 0 2px #8245ec, 0 0 40px #8245ec',
+  }}
+>
+  DOWNLOAD CV
+</a>
+          
         </div>
-        <div className="orbit">
-          <div className="ring">
-            <img src="/portrait.png" alt={p.name} width="288" height="288" />
-          </div>
-          <div className="satellites" aria-hidden="true">
-            <b>
-              <SiReact />
-            </b>
-            <b>
-              <SiPython />
-            </b>
-            <b>
-              <SiTypescript />
-            </b>
-          </div>
-        </div>
-      </div>
-      <div className="stack">
-        <div className="wrap">
-          {stack.map(([name, Icon]) => (
-            <span key={name}>
-              <Icon aria-hidden="true" />
-              {name}
-            </span>
-          ))}
+        {/* Right Side */}
+        <div className="md:w-1/2 flex justify-center md:justify-end">
+          <Tilt
+            className="w-48 h-48 sm:w-64 sm:h-64 md:w-[30rem] md:h-[30rem] border-4 border-purple-700 rounded-full"
+            tiltMaxAngleX={20}
+            tiltMaxAngleY={20}
+            perspective={1000}
+            scale={1.05}
+            transitionSpeed={1000}
+            gyroscope={true}
+          >
+            <img
+              src={profileImage}
+              alt="Zameer Hassan Shah"
+              className="w-full h-full rounded-full object-cover drop-shadow-[0_10px_20px_rgba(130,69,236,0.5)]"
+            />
+          </Tilt>
         </div>
       </div>
     </section>
   );
-}
+};
+
+export default About;

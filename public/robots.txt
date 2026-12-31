@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://zameer-portfolio-jade.vercel.app/sitemap.xml
