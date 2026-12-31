@@ -1,0 +1,68 @@
+export default [
+  {
+    title: "AI, Computer Vision & RAG",
+    skills: [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "OpenCV",
+      "Scikit-learn",
+      "RAG & Vector Search",
+      "FAISS & ChromaDB",
+      "Pydantic",
+      "NumPy",
+      "Pandas",
+    ],
+  },
+  {
+    title: "Frontend",
+    skills: [
+      "React JS",
+      "Next JS",
+      "TypeScript",
+      "JavaScript",
+      "Tailwind CSS",
+      "Bootstrap",
+      "HTML5",
+      "CSS3",
+    ],
+  },
+  {
+    title: "Backend & Databases",
+    skills: [
+      "Laravel",
+      "PHP",
+      "Node JS",
+      "Express JS",
+      "NestJS",
+      "FastAPI",
+      "MySQL",
+      "MongoDB",
+    ],
+  },
+  {
+    title: "Languages",
+    skills: [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "PHP",
+      "SQL",
+      "C++",
+      "Java",
+      "C",
+    ],
+  },
+  {
+    title: "DevOps & Tools",
+    skills: [
+      "Docker",
+      "Linux VPS",
+      "Git",
+      "GitHub",
+      "Postman",
+      "VS Code",
+      "Jupyter",
+    ],
+  },
+];
