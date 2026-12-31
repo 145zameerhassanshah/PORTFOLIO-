@@ -1,15 +1,15 @@
 import { useState, useEffect, useRef } from "react";
 import { FiArrowUpRight, FiMenu, FiX } from "react-icons/fi";
 const links = {
-  about: "About",
   work: "Projects",
+  about: "About",
   experience: "Experience",
   skills: "Skills",
   education: "Education",
 };
 export default function Navbar() {
   const [open, setOpen] = useState(false),
-    [active, setActive] = useState("about"),
+    [active, setActive] = useState("home"),
     toggle = useRef(null);
   useEffect(() => {
     const scroll = () =>
@@ -19,7 +19,7 @@ export default function Navbar() {
             (id) =>
               document.getElementById(id).getBoundingClientRect().top <= 150,
           )
-          .pop() || "about",
+          .pop() || "home",
       );
     const close = (e) => {
       if (e.key === "Escape" && open) {
@@ -43,7 +43,7 @@ export default function Navbar() {
     >
       <div className="wrap bar">
         <a href="#home" className="brand" onClick={() => setOpen(false)}>
-          <span>&lt;/&gt;</span> Zameer<span>.</span>
+          <span>ZS</span> Zameer Shah
         </a>
         <button
           className="menu"

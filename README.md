@@ -27,7 +27,7 @@ Vercel uses the repository root, Vite preset, build command `npm run build` and 
 | Data assembly | src/constants.js |
 | Page order and props | src/App.jsx |
 | Navigation and intro | src/components/Navbar and About |
-| Project filters, artwork, modal | src/components/Work |
+| Project filters, list, modal | src/components/Work |
 | Section heading | src/components/ui/Section.jsx |
 | Contact and footer | src/components/Contact and Footer |
 | Fonts, palette, controls, breakpoints | src/index.css |
@@ -35,8 +35,8 @@ Vercel uses the repository root, Vite preset, build command `npm run build` and 
 | Metadata and schema | index.html |
 | Static headers | vercel.json |
 
-To integrate an API, keep the object shape exported by src/constants.js. Fetch and validate the response in a separate service and pass it to App via the data prop in src/main.jsx. Keep loading and error handling there. Use only public values in VITE_ variables. Validate outbound URLs and keep project IDs unique. New artwork is mapped by numeric ID in Artwork.jsx, with a fallback icon.
+To integrate an API, keep the object shape exported by src/constants.js. Fetch and validate the response in a separate service and pass it to App via the data prop in src/main.jsx. Keep loading and error handling there. Use only public values in VITE_ variables. Validate outbound URLs and keep project IDs unique. Projects display in a text list.
 
 ## Before release
 
-Test at 320, 390, 768, 1024 and 1440px. Navigate with Tab, check the menu, filters, all project dialogs, Escape, CV download and contact destinations. Review claims and publication permissions for each project. The cards use illustrations. No private repositories or screenshots are required.
+Test at 320, 390, 768, 1024 and 1440px. Navigate with Tab, check the menu, filters, all project dialogs, Escape, CV download and contact destinations. Review claims and publication permissions for each project. No private repositories or screenshots are required.
